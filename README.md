@@ -27,6 +27,29 @@ Whether it's splitting a weekend trip bill, managing monthly household groceries
 
 ---
 
+## 📱 App Screenshots
+
+Explore the BalanceFlow interface, featuring a nostalgic 90s-inspired design.
+
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center"><b>Profile</b><br><img src="docs/screenshots/profile.jpg" alt="BalanceFlow Profile" width="220"></td>
+    <td align="center"><b>Notifications</b><br><img src="docs/screenshots/notifications.jpg" alt="BalanceFlow Notifications" width="220"></td>
+    <td align="center"><b>Dashboard</b><br><img src="docs/screenshots/dashboard.jpg" alt="BalanceFlow Dashboard" width="220"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Profile Details</b><br><img src="docs/screenshots/profile-details.jpg" alt="BalanceFlow Profile Details" width="220"></td>
+    <td align="center"><b>Sign Up</b><br><img src="docs/screenshots/sign-up.jpg" alt="BalanceFlow Sign Up" width="220"></td>
+    <td align="center"><b>Expense Groups</b><br><img src="docs/screenshots/groups.jpg" alt="BalanceFlow Expense Groups" width="220"></td>
+  </tr>
+</table>
+
+</div>
+
+---
+
 ## ✨ Features
 
 - **👥 Group Expense Management**: Create groups, invite members, track shared costs, and calculate who owes whom effortlessly.
