@@ -35,14 +35,14 @@ Explore the BalanceFlow interface, featuring a nostalgic 90s-inspired design.
 
 <table>
   <tr>
-    <td align="center"><b>Profile</b><br><img src="docs/screenshots/profile.jpg" alt="BalanceFlow Profile" width="220"></td>
-    <td align="center"><b>Notifications</b><br><img src="docs/screenshots/notifications.jpg" alt="BalanceFlow Notifications" width="220"></td>
-    <td align="center"><b>Dashboard</b><br><img src="docs/screenshots/dashboard.jpg" alt="BalanceFlow Dashboard" width="220"></td>
+    <td align="center"><b>Profile</b><br><img src="profile.jpg" alt="BalanceFlow Profile" width="220"></td>
+    <td align="center"><b>Notifications</b><br><img src="notifications.jpg" alt="BalanceFlow Notifications" width="220"></td>
+    <td align="center"><b>Dashboard</b><br><img src="dashboard.jpg" alt="BalanceFlow Dashboard" width="220"></td>
   </tr>
   <tr>
-    <td align="center"><b>Profile Details</b><br><img src="docs/screenshots/profile-details.jpg" alt="BalanceFlow Profile Details" width="220"></td>
-    <td align="center"><b>Sign Up</b><br><img src="docs/screenshots/sign-up.jpg" alt="BalanceFlow Sign Up" width="220"></td>
-    <td align="center"><b>Expense Groups</b><br><img src="docs/screenshots/groups.jpg" alt="BalanceFlow Expense Groups" width="220"></td>
+    <td align="center"><b>Profile Details</b><br><img src="profile-details.jpg" alt="BalanceFlow Profile Details" width="220"></td>
+    <td align="center"><b>Sign Up</b><br><img src="sign-up.jpg" alt="BalanceFlow Sign Up" width="220"></td>
+    <td align="center"><b>Expense Groups</b><br><img src="groups.jpg" alt="BalanceFlow Expense Groups" width="220"></td>
   </tr>
 </table>
 
